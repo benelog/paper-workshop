@@ -15,6 +15,8 @@ export const area=p=>{let s=0;for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)
 export const inside=(p,[x,y])=>{let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const [a,b]=p[i],[d,e]=p[j];if(b>y!==e>y&&x<(d-a)*(y-b)/(e-b)+a)c=!c}return c};
 /** 축(점 P, 방향 a) 둘레로 도는 강체 운동 */
 export const turning=(P,a,d)=>{a=unit(a);const c=Math.cos(rad(d)),s=Math.sin(rad(d)),dir=x=>add(add(mul(x,c),mul(cross(a,x),s)),mul(a,dot(a,x)*(1-c)));return {dir,pt:x=>add(P,dir(sub(x,P)))}};
+/** 면에 붙은 좌표축 */
+export const frame=f=>[f.o,f.u,f.v,cross(f.u,f.v)];
 /** 좌표축 e를 g로 옮기는 운동. e와 g는 [원점, 축, 축, 축] */
 export const reframe=(e,g)=>{const dir=x=>[1,2,3].reduce((s,i)=>add(s,mul(g[i],dot(x,e[i]))),[0,0,0]);return {dir,pt:x=>add(g[0],dir(sub(x,e[0])))}};
 /** 삼각형 a를 합동인 삼각형 b로 옮기는 운동. side는 a가 놓인 면의 위쪽 */

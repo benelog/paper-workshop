@@ -5,7 +5,8 @@
 import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {fileURLToPath} from 'node:url';
 import {launch,serve} from './chrome.mjs';import {ROOT,SRC,CACHE,LANGS,json,load} from './toys.mjs';import {Art} from '../src/lib/art.js';import {guide} from './guide.mjs';
 const files=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(d,e.name)):[path.join(d,e.name)]).sort();
-export const stamp=id=>{const h=createHash('sha256');for(const f of [...files(path.join(SRC,'lib')),...files(path.join(SRC,'toys',id)),...files(path.join(SRC,'text')),...['render.mjs','guide.mjs','stage.html','chrome.mjs'].map(f=>path.join(ROOT,'tools',f))])h.update(path.relative(ROOT,f)).update(fs.readFileSync(f));return h.digest('hex')};
+// 페이지에서만 쓰는 움직임(motion.js, player.js)은 그림에 영향을 주지 않으므로 뺀다
+export const stamp=id=>{const h=createHash('sha256');for(const f of [...files(path.join(SRC,'lib')).filter(f=>!/(motion|player)\.js$/.test(f)),...files(path.join(SRC,'toys',id)),...files(path.join(SRC,'text')),...['render.mjs','guide.mjs','stage.html','chrome.mjs'].map(f=>path.join(ROOT,'tools',f))])h.update(path.relative(ROOT,f)).update(fs.readFileSync(f));return h.digest('hex')};
 export const fresh=id=>{try{return fs.readFileSync(path.join(CACHE,id,'stamp'),'utf8')===stamp(id)}catch{return false}};
 export async function render(ids){
   const srv=await serve(ROOT),c=await launch(),common=Object.fromEntries(LANGS.map(l=>[l,json(path.join(SRC,'text',l+'.json'))]));

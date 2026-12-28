@@ -1,5 +1,5 @@
 // 종이배: A4 한 장으로 접는 배. 원뿔 모양으로 벌리는 자세는 네 면의 각도 관계로 계산한다
-import {Paper,Steps,openCone,mirror,at,middle,lerp} from '../../lib/paper.js';
+import {Paper,Steps,openCone,mirror,at,middle,lerp,inside,frame,reframe} from '../../lib/paper.js';
 import {rect,circle,heart} from '../../lib/art.js';
 const K=105,all=()=>true;
 const half=(p,t)=>p.fold([-1,0],[1,0],180*t,undefined,{top:1});
@@ -18,7 +18,10 @@ const up=(p,t)=>p.fold([1,-D],[-1,-D],180*t,f=>at(f,middle(f.p))[2]>0).fold([1,-
 const boat=(hat,a=42,Y=65)=>{const c=openCone(hat,a,Z).spin([0,0,0],[1,0,0],-90),n=[0,0,1]; // 꼭짓점이 아래(-z), 벌어진 쪽이 위
   const lowSide=c.box().lo[2]<-50;const q=lowSide?c.spin([0,0,0],[1,0,0],180):c;
   return q.split(n,Y).map(f=>{const m=mirror([0,0,Y],n);return {...f,o:m.pt(f.o),u:m.dir(f.u),v:m.dir(f.v)}},f=>at(f,middle(f.p))[2]<Y).shift([0,0,-Y])};
-let hat;
+let hat,wedge; // 벌리기 전의 모자와 작은 세모
+/** 마름모를 당긴다. 작은 세모로 돌아간 다음, 꼭대기의 두 끝(뱃머리와 뱃고물)이 양옆으로 벌어진다 */
+const pull=(p,t)=>{const k=.25,u=(t-k)/(1-k);if(u<0)return quarter(openCone(wedge,45*t/k,0));
+  const from=boat(hat,0,D).faces[0],to=quarter(openCone(wedge,45,0)).faces.find(f=>inside(f.p,middle(from.p)));return boat(hat,42*u,lerp(D,65,u)).move(reframe(frame(from),frame(to)))};
 export default {
   sheets:1,tools:[],level:2,through:true,until:4,loose:{all:8.5},
   art(a){
@@ -39,7 +42,7 @@ export default {
     .step({id:'back',t:.55,view:{az:-24,el:22},pose:(p,t)=>back(p,t),after:p=>hat=wrap2(back(p,1),1).cool(),track:[[105,295]]})
     .step({id:'open',t:.55,view:{az:-28,el:20},pose:(p,t)=>openCone(p,45*(1-t),Z),after:p=>quarter(openCone(p,0,Z)),arrows:()=>[[[0,-104,8],[0,-98,34],[0,-90,60]],[[0,-104,-8],[0,-98,-34],[0,-90,-60]]]})
     .step({id:'up',t:.55,view:{az:-26,el:24},pose:up,arrows:()=>[[[0,-146,4],[0,-128,52],[0,-74,76],[0,-22,52],[0,-6,6]]]})
-    .step({id:'open2',t:.55,view:{az:-28,el:20},pose:(p,t)=>openCone(p,45*(1-t),0),after:p=>quarter(openCone(p,0,0)),arrows:()=>[[[0,-72,8],[0,-68,26],[0,-62,44]],[[0,-72,-8],[0,-68,-26],[0,-62,-44]]]})
-    .step({id:'pull',t:1,view:{az:-14,el:46},pose:(p,t)=>p,arrows:()=>[[[-10,-10,7],[-34,-4,12],[-66,-8,12]],[[10,-10,7],[34,-4,12],[66,-8,12]]]})
+    .step({id:'open2',t:.55,view:{az:-28,el:20},pose:(p,t)=>openCone(p,45*(1-t),0),after:p=>quarter(openCone(wedge=p,0,0)),arrows:()=>[[[0,-72,8],[0,-68,26],[0,-62,44]],[[0,-72,-8],[0,-68,-26],[0,-62,-44]]]})
+    .step({id:'pull',t:.6,view:{az:-14,el:46},pose:pull,arrows:()=>[[[-10,-10,7],[-34,-4,12],[-66,-8,12]],[[10,-10,7],[34,-4,12],[66,-8,12]]]})
     .step({id:'done',t:1,view:{az:-30,el:26},pose:()=>boat(hat)})
 };

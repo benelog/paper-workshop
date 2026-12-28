@@ -50,7 +50,9 @@
  "skip": "Skip to content",
  "lang": "Language",
  "step": "Step {n}",
- "open3d": "Turn it in 3D",
+ "open3d": "Follow the steps in 3D",
+ "turn": "Drag to turn it.",
+ "turnKeys": "Turn it with the left and right arrow keys.",
  "print": "How to print",
  "printTips": [
   "In the print dialog, set the scale to \"Actual size\" or 100%. Turn off \"Fit to page\".",

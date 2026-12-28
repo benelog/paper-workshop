@@ -1,7 +1,8 @@
 // 모델을 점검한다. 브라우저가 필요 없다.
 //   1. 붙어 있어야 할 종이가 단계마다 붙어 있는가(찢어지거나 늘어난 곳이 없는가)
+//      한 단계에서 다음 단계로 옮기는 움직임에서도 붙어 있는가
 //   2. 도안이 인쇄할 수 있는 범위 안에 있는가  3. 작품별 치수  4. 한국어와 영어 문구가 짝이 맞는가
-import fs from 'node:fs';import path from 'node:path';import {load,LANGS,SRC,json,IDS} from './toys.mjs';import {at,normal,dot,area,inside,middle,len,sub} from '../src/lib/paper.js';import {Art} from '../src/lib/art.js';
+import fs from 'node:fs';import path from 'node:path';import {load,LANGS,SRC,json,IDS} from './toys.mjs';import {at,normal,dot,area,inside,middle,len,sub} from '../src/lib/paper.js';import {morph} from '../src/lib/motion.js';import {Art} from '../src/lib/art.js';
 const ids=process.argv.slice(2).filter(a=>!a.startsWith('-'));let bad=0;const fail=(...m)=>{bad++;console.log('FAIL',...m)},ok=(...m)=>console.log('  ok',...m);
 /** 도안에서 변을 맞댄 두 면이 공간에서도 맞닿아 있는지. 겹의 두께만큼은 벌어질 수 있다 */
 const torn=(paper,t)=>{let worst=0,where='';const by={};for(const f of paper.faces)if(!f.waste)(by[f.piece+'/'+f.sheet]??=[]).push(f);
@@ -17,6 +18,7 @@ for(const toy of await load(ids.length?ids:IDS)){
   for(let k=0;k<s.list.length;k++){const st=s.list[k];let w=[0,''];for(const t of [0,.25,.5,.75,1]){if(st.from&&t<st.from)continue;const p=s.at(k,t),r=torn(p,toy);if(r[0]>w[0])w=[...r,t];
       for(const f of p.faces)if(Math.abs(len(f.u)-1)>1e-6||Math.abs(len(f.v)-1)>1e-6||Math.abs(dot(f.u,f.v))>1e-6){fail(toy.id,st.id,'종이가 늘어남');break}}
     const lim=toy.loose?.[st.id]??toy.loose?.all??3.2;(w[0]>lim?fail:ok)(`${toy.id} ${k+1} ${st.id}`,`벌어짐 ${w[0].toFixed(2)}mm`,w[0]>.5?`${w[1]} t=${w[2]}`:'');
+    if(k<s.list.length-1){const n=s.list[k+1],m=morph(s.at(k,1),s.at(k+1,n.from??0)),r=[.2,.4,.6,.8].map(t=>torn(m(t).paper,toy)).sort((a,b)=>b[0]-a[0])[0],l=Math.max(lim,toy.loose?.[n.id]??0);if(r[0]>l)fail(`${toy.id} ${st.id} → ${n.id}`,`옮기는 동안 벌어짐 ${r[0].toFixed(2)}mm`,r[1])}
     if(!s.tracks(k).every(l=>l.length>1))fail(toy.id,st.id,'화살표의 점을 찾지 못함')}
   // 접힌 모습에서 계산한 접는 방향을 도안의 선과 비교한다. 여러 번 접는 선은 마지막에 접힌 방향을 쓴다
   const marks=[];for(let i=0;i<toy.sheets;i++){const a=new Art('tex');toy.art(a,i);marks.push(a.lines)}

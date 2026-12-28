@@ -35,7 +35,8 @@
  "toolNeed": {
   "scissors": "가위",
   "glue": "풀(딱풀 또는 목공풀)",
-  "pencil": "연필"
+  "pencil": "연필",
+  "led": "작은 LED 등(없어도 됩니다)"
  },
  "how": "만드는 순서",
  "play": "이렇게 놀아요",

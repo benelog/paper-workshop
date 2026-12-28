@@ -1,0 +1,59 @@
+{
+ "name": "Glowing Lantern",
+ "summary": "A paper lantern with a round belly. It has the red top and blue bottom of a cheongsachorong, a traditional Korean lantern.",
+ "paper": "80gsm copy paper is right. Thick paper lets less light through.",
+ "play": [
+  "Use only an LED light inside. Paper burns, so never use a candle or a hot bulb.",
+  "Darken the room, turn on the LED light and see how the yellow tube looks.",
+  "Stand it on a desk or hang it by the handle without a light.",
+  "Color the uncolored template for New Year, a harvest festival or a birthday."
+ ],
+ "science": "The outer paper is 16mm longer than the inner tube. When you line up both ends with the tube, the extra length has nowhere to go, so the middle bends outward.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the parts",
+   "text": "Cut out the outer paper, the yellow tube and the handle along their outlines. Do not cut the vertical lines on the outer paper yet."
+  },
+  "half": {
+   "title": "Fold the outer paper in half",
+   "text": "Fold on the blue center line with the picture outside."
+  },
+  "slits": {
+   "title": "Cut the slits",
+   "text": "Start at the folded edge and cut along every vertical line. Stop where the yellow border begins."
+  },
+  "open": {
+   "title": "Unfold",
+   "text": "Unfold the outer paper gently. Leave the crease in the middle as it is."
+  },
+  "tube": {
+   "title": "Roll the inner tube",
+   "text": "Roll the yellow paper into a tube with the color outside. Glue the tab inside."
+  },
+  "wrap": {
+   "title": "Wrap the outer paper",
+   "text": "Put glue inside the bottom border of the outer paper. Line it up with the bottom of the tube, wrap it around and glue the two tabs."
+  },
+  "push": {
+   "title": "Push the top down",
+   "text": "Put glue inside the top border. Push it down to the top of the tube and stick it there. The middle bulges out."
+  },
+  "handle": {
+   "title": "Attach the handle",
+   "text": "Glue both ends of the handle inside the tube, facing each other."
+  },
+  "light": {
+   "title": "Add a light",
+   "text": "Turn on an LED light, set it on the desk and lower the lantern over it. Skip this step if you have no LED light. Never use a candle."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Stand it on a desk or hang it by the handle."
+  }
+ },
+ "sheet": {
+  "inner": "Inner tube\nDo not cut slits. Roll it up.",
+  "handle": "Handle",
+  "led": "LED light only\nNo candles"
+ }
+}

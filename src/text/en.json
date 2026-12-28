@@ -35,7 +35,8 @@
  "toolNeed": {
   "scissors": "Scissors",
   "glue": "Glue stick or white glue",
-  "pencil": "Pencil"
+  "pencil": "Pencil",
+  "led": "Small LED light (optional)"
  },
  "how": "How to make it",
  "play": "How to play",

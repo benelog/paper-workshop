@@ -59,7 +59,7 @@ export function arrow(l,k=1){
     const e=w>1.5?.7*k:0,h=new T.Mesh(new T.ConeGeometry(3.6*k+e*1.3,head+e*2.4,20),flat(col));h.position.copy(V(add(base,mul(dir,head/2))));h.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),V(dir));h.renderOrder=o+(w>1.5?0:1);g.add(h)}
   return g;
 }
-// 도구: 가위, 풀, 연필, 숨. 모두 단순한 도형으로 만든다
+// 도구: 가위, 풀, 연필, LED 등. 모두 단순한 도형으로 만든다
 const lam=(c,o)=>new T.MeshLambertMaterial({color:C(c),...o}),mesh=(g,m,p=[0,0,0],r=[0,0,0])=>{const x=new T.Mesh(g,m);x.position.set(...p);x.rotation.set(...r);x.castShadow=true;return x};
 const PROPS={
   scissors(){const g=new T.Group(),steel=lam('#c3ccd3'),red=lam('#e4402c');for(const s of [1,-1]){const h=new T.Group(),b=new T.Shape();b.moveTo(-2.5,-6);b.lineTo(2.6,-6);b.lineTo(2.2,18);b.lineTo(0,44);b.lineTo(-2.5,20);h.add(mesh(new T.ExtrudeGeometry(b,{depth:1,bevelEnabled:false}),steel,[0,0,s>0?0:1.1]));
@@ -67,6 +67,7 @@ const PROPS={
     g.add(mesh(new T.CylinderGeometry(1.8,1.8,3,16),lam('#7d8a94'),[0,0,1],[Math.PI/2,0,0]));return g},
   glue(){const g=new T.Group();g.add(mesh(new T.CylinderGeometry(8,8,34,28),lam('#ffc93c'),[0,0,32],[Math.PI/2,0,0]),mesh(new T.CylinderGeometry(8.15,8.15,12,28),lam('#fff'),[0,0,33],[Math.PI/2,0,0]),mesh(new T.CylinderGeometry(7,7,7,28),lam('#e6e9ec'),[0,0,12],[Math.PI/2,0,0]),mesh(new T.CylinderGeometry(5.8,5.8,9,28),lam('#fdfdf6'),[0,0,5],[Math.PI/2,0,0]));return g},
   pencil({r=3.6,length=130}){const g=new T.Group();g.add(mesh(new T.CylinderGeometry(r,r,length,6),lam('#ffc93c',{flatShading:true})),mesh(new T.CylinderGeometry(r,1.1,12,6),lam('#ecd0a0',{flatShading:true}),[0,-length/2-6,0]),mesh(new T.CylinderGeometry(1.1,0,4,6),lam(INK),[0,-length/2-14,0]),mesh(new T.CylinderGeometry(r,r,8,16),lam('#ef8a8a'),[0,length/2+4,0]));return g},
+  led(){const g=new T.Group(),up=[Math.PI/2,0,0],f=mesh(new T.SphereGeometry(4.2,20,14),new T.MeshBasicMaterial({color:C('#ffd54a')}),[0,0,19]);f.scale.z=1.7;g.add(mesh(new T.CylinderGeometry(19,19,13,40),lam('#fff'),[0,0,6.5],up),mesh(new T.CylinderGeometry(16,16,1,40),lam('#ffeeb0'),[0,0,13.2],up),f);return g},
 };
 /** 전체를 흐리게 한다. k는 0(안 보임)에서 1까지 */
 const fade=(g,k)=>{if(k<1)g.traverse(o=>{if(o.material){o.material.transparent=true;o.material.opacity=k;o.castShadow&&=k>.5}});return g};

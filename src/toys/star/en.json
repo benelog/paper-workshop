@@ -1,0 +1,62 @@
+{
+ "name": "One-Snip Star",
+ "summary": "Fold the paper, snip once and a star appears. Glue two stars together to make a decoration that is puffy on both sides.",
+ "paper": "80gsm copy paper is right. You cut ten layers at once, so thick paper is hard to cut.",
+ "play": [
+  "Hang it in a window or on a tree. Tape a thread inside the top point before you glue the two stars together.",
+  "Hang several on a long string to decorate a wall. You can also make just the front star and stick it on the wall.",
+  "On the uncolored template, color neighboring triangles light and dark in turn. The star looks even puffier.",
+  "Fold another sheet the same way, change the angle of the cut and see what star you get."
+ ],
+ "science": "Lines through the center divide the star into ten identical triangles. When every line is folded, all ten edges of the star stack up in one line, so a single cut makes the whole star.",
+ "steps": {
+  "cut": {
+   "title": "Cut in two and cut out the back star",
+   "text": "Cut the sheet in two along the horizontal line. Cut out the back star at the bottom together with its tabs. Leave the top piece whole and do not cut out its star."
+  },
+  "half": {
+   "title": "Fold in half",
+   "text": "Fold the top piece on line 1. Turn the left side behind so the picture stays outside."
+  },
+  "down": {
+   "title": "Fold the top down",
+   "text": "Fold the top part down to the front on line 2."
+  },
+  "up": {
+   "title": "Fold the bottom up",
+   "text": "Fold the bottom part up to the front on line 3."
+  },
+  "narrow": {
+   "title": "Fold in half again",
+   "text": "Fold the top part down to the front on line 4. When you have a narrow fan, press it hard with your fingernail."
+  },
+  "snip": {
+   "title": "Snip once",
+   "text": "Cut straight along the black star line you see on top. Ten layers are thick, so an adult should cut or help hold it. Keep the pointed side with the center."
+  },
+  "open": {
+   "title": "Unfold",
+   "text": "Undo the folds one by one. A star appears."
+  },
+  "shape": {
+   "title": "Puff up the front star",
+   "text": "Refold the blue lines to the points as mountain folds and the red lines to the inner corners as valley folds. The center rises."
+  },
+  "back": {
+   "title": "Puff up the back star",
+   "text": "Fold the back star the same way. Fold its five tabs behind."
+  },
+  "join": {
+   "title": "Glue the two stars",
+   "text": "Put glue on the tabs and cover them with the front star. Match the points and press the tabs one at a time."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "When the glue is dry, hang it up as a decoration."
+  }
+ },
+ "sheet": {
+  "front": "Front star\nDo not cut it out first.\nFold 1, 2, 3, 4 in order,\nthen snip once",
+  "back": "Back star\nCut it out\nwith its tabs"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "name": "Infinity Cube",
+ "summary": "A cube that folds and unfolds forever. The colors on the outside change each time.",
+ "paper": "Use 120-160gsm paper. If you use 80gsm copy paper, handle the boxes gently.",
+ "play": [
+  "Keep folding in one direction. Count the folds until it looks like the start again.",
+  "Race to change the red cube into the blue cube.",
+  "Draw on the uncolored template to make a story cube that changes with each fold."
+ ],
+ "science": "The eight boxes are joined in a loop. The cube folds only where the hinges line up, so the folding direction keeps changing and never ends.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the parts",
+   "text": "Cut out eight boxes and eight hinge strips from the two sheets."
+  },
+  "box": {
+   "title": "Fold and glue the boxes",
+   "text": "Fold every line with the print outside. Glue the tabs to make a box. Make eight."
+  },
+  "line": {
+   "title": "Set them in two rows",
+   "text": "Turn all numbers face up and upright. Put 1-4 in the top row and 5-8 in the bottom row, touching."
+  },
+  "top": {
+   "title": "Glue the top hinges",
+   "text": "Glue the four green strips (top hinges) on top. Two join 2 to 3 and 6 to 7 in the middle. Two join 1 to 5 and 4 to 8 at the ends. Match each center line to the gap between boxes."
+  },
+  "side": {
+   "title": "Glue the side hinges",
+   "text": "Glue the four red strips (side hinges) on the long sides. In front, join 5 to 6 and 7 to 8. At the back, join 1 to 2 and 3 to 4. Wait until the glue is fully dry."
+  },
+  "book": {
+   "title": "Close it like a book",
+   "text": "Fold the right half over the left half to make a red cube. Then open it again."
+  },
+  "bar": {
+   "title": "Fold it long",
+   "text": "Now fold the back row over the front row. You get a long bar."
+  },
+  "ends": {
+   "title": "Swing the ends",
+   "text": "Swing both ends to the front until they meet. You get a blue cube."
+  },
+  "done": {
+   "title": "Keep folding",
+   "text": "Open the top half toward the front. Keep folding and unfolding the same way."
+  }
+ },
+ "sheet": {
+  "tab": "Glue",
+  "order": "How to set the boxes",
+  "topStrip": "Top hinge",
+  "side": "Side hinge",
+  "both": "Print both sheets. They make eight boxes and eight hinges."
+ }
+}

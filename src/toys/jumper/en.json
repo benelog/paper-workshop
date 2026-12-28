@@ -1,0 +1,53 @@
+{
+ "name": "Jumping Frog",
+ "summary": "Press its back end, let go and the frog jumps. Fold it from one A4 sheet without cutting.",
+ "paper": "Plain 80gsm copy paper is right. The frog has many layers, so thick paper is hard to fold.",
+ "play": [
+  "Press the back end with a finger, then let the finger slide off backward.",
+  "Mark a starting line and see whose frog jumps farthest.",
+  "Use a plate or a box as a pond and make the frog jump in.",
+  "If it does not jump well, press the back folds again with a fingernail."
+ ],
+ "science": "The folded pleat at the back works like a spring. You bend the paper when you press. It straightens, pushes the floor and lifts the frog.",
+ "steps": {
+  "half": {
+   "title": "Fold in half lengthwise",
+   "text": "Lay the printed side face up and fold the left half behind. You get a strip 105mm wide."
+  },
+  "cross": {
+   "title": "Make an X",
+   "text": "Fold the top right corner to the left edge and unfold. Do the same with the top left corner."
+  },
+  "level": {
+   "title": "Make a level line",
+   "text": "Fold the top back through the center of the X and unfold."
+  },
+  "head": {
+   "title": "Collapse into a triangle",
+   "text": "Push both sides in and press the top down. You get a triangle for the head."
+  },
+  "legs": {
+   "title": "Fold the front legs",
+   "text": "Take only the upper layer of the triangle. Fold both points up and outward at a slant."
+  },
+  "sides": {
+   "title": "Fold the sides in",
+   "text": "Fold both sides of the body to the center. Tuck the ends under the front legs."
+  },
+  "up": {
+   "title": "Fold up",
+   "text": "Fold the bottom end up to the base of the triangle."
+  },
+  "down": {
+   "title": "Fold back down",
+   "text": "Fold half of that flap back down. This pleat is the spring."
+  },
+  "done": {
+   "title": "Turn it over",
+   "text": "Turn the frog over and sit it down. Press the back end and let go to make it jump."
+  }
+ },
+ "sheet": {
+  "side": "Start with this side face up"
+ }
+}

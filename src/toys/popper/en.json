@@ -1,0 +1,49 @@
+{
+ "name": "Paper Popper",
+ "summary": "Hold the two points, swing it down and it goes bang. You can play as soon as it is folded.",
+ "paper": "Plain 80gsm copy paper is right. With thick, stiff paper the inside will not pop out.",
+ "play": [
+  "Hold both points between your thumb and finger. Swing your arm down fast and snap your wrist.",
+  "If it makes no sound, pull the inner paper out a little and try again.",
+  "Push the popped paper back in and use it again and again.",
+  "Do not swing it near anyone's face or ears."
+ ],
+ "science": "A fast swing makes the folded inner paper catch air and open all at once. The air shakes hard, and you hear a loud bang.",
+ "steps": {
+  "crease": {
+   "title": "Fold lengthwise and unfold",
+   "text": "Lay the printed side face down. Match the long edges, fold in half and unfold."
+  },
+  "corners": {
+   "title": "Fold the four corners",
+   "text": "Fold all four corners to the center line."
+  },
+  "half": {
+   "title": "Fold in half lengthwise",
+   "text": "Fold in half again along the center line. The folded corners go inside."
+  },
+  "mid": {
+   "title": "Make a middle line",
+   "text": "Bring the two ends together, fold in half and unfold."
+  },
+  "points": {
+   "title": "Fold both points down",
+   "text": "Fold both ends down so the long top edge meets the middle line. You get a square."
+  },
+  "back": {
+   "title": "Fold in half backward",
+   "text": "Fold in half backward along the middle line. The two points must stay on the outside."
+  },
+  "hold": {
+   "title": "Hold the points",
+   "text": "Pinch only the two outer points between your thumb and finger. Leave the inner paper free."
+  },
+  "done": {
+   "title": "Swing it and pop",
+   "text": "Swing it down fast. The inner paper pops out with a bang."
+  }
+ },
+ "sheet": {
+  "side": "Start with this side face down"
+ }
+}

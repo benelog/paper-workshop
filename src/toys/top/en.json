@@ -1,0 +1,49 @@
+{
+ "name": "Spinning Top",
+ "summary": "A top whose colors seem to mix as it spins. Even the axle is rolled from paper.",
+ "paper": "Use 120-160gsm paper. If you use 80gsm copy paper, glue an extra piece of thick paper inside the disc.",
+ "play": [
+  "Twist the top of the axle between your thumb and finger. Use a flat, smooth surface.",
+  "Watch yellow with blue and red with yellow. What colors do you see?",
+  "Put the disc on upside down. The swirl seems to grow or shrink.",
+  "Color the uncolored template with two colors in turn and guess what they will make."
+ ],
+ "science": "When the top spins fast, your eyes cannot see each color alone, so the colors look mixed. A spinning top also tends to keep its axle pointing the same way, so it stays up.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the parts",
+   "text": "Cut out one long block for the disc, one axle and two ring strips."
+  },
+  "disc": {
+   "title": "Fold and glue the disc",
+   "text": "Fold the block in half with the print outside and glue the whole inside. When dry, cut out the circle."
+  },
+  "hole": {
+   "title": "Make the center hole",
+   "text": "Make a small hole at the cross mark with a pencil tip. Start smaller than the axle. An adult should do this step."
+  },
+  "axle": {
+   "title": "Roll the axle",
+   "text": "Roll tightly from the wide end with the print outside. Put glue on the back of the last edge. The slanted side becomes the pointed tip."
+  },
+  "join": {
+   "title": "Insert the axle",
+   "text": "Push the pointed tip down through the hole. Set the disc 22mm above the tip."
+  },
+  "ring": {
+   "title": "Wrap the rings",
+   "text": "Wrap and glue one strip on the axle just above the disc and one just below. Glue them to the disc too and let everything dry."
+  },
+  "done": {
+   "title": "Spin it",
+   "text": "Hold the axle upright and twist the top."
+  }
+ },
+ "sheet": {
+  "back": "Glue the back of this end",
+  "ring": "Ring strip",
+  "inner": "Start rolling here",
+  "pDisc": "Disc: fold, glue, then cut",
+  "pAxle": "Axle: roll tightly"
+ }
+}

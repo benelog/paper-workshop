@@ -26,6 +26,7 @@ node tools/shot.mjs ko/car/ en/@390 --out 폴더 # 화면 저장. --all은 모�
 | `src/lib/stage.js` | 3D 그림(three.js). 도구와 페이지가 함께 쓴다 |
 | `src/lib/motion.js`, `player.js` | 단계 사이를 잇는 움직임과 단계 이동의 순서 |
 | `src/site/` | 스타일과 페이지의 프로그램 |
+| `tools/og.mjs` | 공유 이미지(`og:image`). 작품 이름과 완성 그림으로 언어마다 만든다 |
 
 ## 접는 계산
 
@@ -48,5 +49,7 @@ node tools/shot.mjs ko/car/ en/@390 --out 폴더 # 화면 저장. --all은 모�
 2. `check.mjs`를 통과시킵니다. "벌어짐"은 붙어 있어야 할 종이가 떨어진 거리입니다. "접는 방향이 다름"은 도안의 산 접기와 골 접기 표시가 계산과 반대라는 뜻입니다.
 3. `preview.mjs`로 모든 단계의 그림과 도안을 직접 봅니다.
 4. README의 표에 추가합니다.
+
+공유 이미지와 og 태그는 `build.mjs`가 `ko.json`, `en.json`의 이름과 설명으로 만듭니다.
 
 `tools: []`인 작품에 "접기만" 태그가 붙습니다. 도안의 문구는 `a.label(x, y, '이름')`으로 넣고 내용은 JSON의 `sheet`에 씁니다. 3D 그림에는 문구가 나오지 않으므로 그림을 언어별로 만들지 않습니다.

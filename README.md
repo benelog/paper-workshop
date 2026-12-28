@@ -2,7 +2,7 @@
 
 A4 용지로 만드는 장난감 도안 모음입니다. 단계별 3D 그림을 보며 아이와 함께 만들 수 있습니다.
 
-**https://benelog.github.io/paper-workshop/** (한국어, English)
+**https://paper-workshop.benelog.net/** (한국어, English)
 
 ## 볼 수 있는 것
 

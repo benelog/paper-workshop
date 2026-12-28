@@ -1,6 +1,6 @@
 # 종이 공작실
 
-A4 용지로 만드는 장난감 도안 사이트(https://benelog.github.io/paper-workshop/)의 저장소입니다. 구조, 명령, 작품을 추가하는 방법은 `DEVELOPMENT.md`에 있습니다.
+A4 용지로 만드는 장난감 도안 사이트(https://paper-workshop.benelog.net/)의 저장소입니다. 구조, 명령, 작품을 추가하는 방법은 `DEVELOPMENT.md`에 있습니다.
 
 ## 작품의 조건
 

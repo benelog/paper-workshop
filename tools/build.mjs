@@ -3,7 +3,7 @@
 //   node tools/build.mjs --serve 8000    만든 뒤 http://localhost:8000/ 에서 보여 준다
 import fs from 'node:fs';import path from 'node:path';import os from 'node:os';import {spawn} from 'node:child_process';import {createHash} from 'node:crypto';
 import {ROOT,SRC,OUT,CACHE,LANGS,IDS,json,load} from './toys.mjs';import {fresh} from './render.mjs';import {serve} from './chrome.mjs';import {esc,fill,legend,needs} from './guide.mjs';
-export const BASE='https://benelog.github.io/paper-workshop/',REPO='https://github.com/benelog/paper-workshop';
+export const BASE='https://paper-workshop.benelog.net/',REPO='https://github.com/benelog/paper-workshop';
 const args=process.argv.slice(2),port=args.includes('--serve')?+(args[args.indexOf('--serve')+1]||8000):0;
 // 1. 그림과 PDF: 바뀐 작품을 코어 수의 절반만큼 나누어 동시에 만든다
 const todo=IDS.filter(id=>!fresh(id)),jobs=Math.min(todo.length,Math.max(2,os.cpus().length>>1));

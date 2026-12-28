@@ -11,7 +11,7 @@ node tools/build.mjs [--serve 8000]            # _site/ 만들기. 바뀐 작품
 node tools/shot.mjs ko/car/ en/@390 --out 폴더 # 화면 저장. --all은 모든 페이지 점검
 ```
 
-`main`에 push하면 GitHub Actions가 점검하고 그림과 PDF를 만들어 GitHub Pages에 배포합니다. 만든 파일은 저장소에 넣지 않습니다.
+`main`에 push하면 GitHub Actions가 점검하고 그림과 PDF를 만들어 GitHub Pages(https://paper-workshop.benelog.net/)에 배포합니다. 도메인은 저장소의 Pages 설정과 Netlify DNS의 CNAME 레코드(`benelog.github.io`)로 연결합니다. 만든 파일은 저장소에 넣지 않습니다.
 
 ## 구조
 

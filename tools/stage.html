@@ -1,0 +1,21 @@
+<!DOCTYPE html><meta charset="utf-8"><title>stage</title><canvas id="c"></canvas>
+<script src="/src/lib/vendor/three.min.js"></script>
+<script type="module">
+import {Stage} from '/src/lib/stage.js';import {Art} from '/src/lib/art.js';
+const T=THREE,stage=new Stage(document.getElementById('c')),toys={};
+const raster=async(svg,w)=>{const i=new Image();i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await i.decode();const c=document.createElement('canvas');c.width=w;c.height=Math.round(w*297/210);const g=c.getContext('2d');g.drawImage(i,0,0,c.width,c.height);return c};
+window.load=async id=>{if(toys[id])return toys[id];const toy=(await import(`/src/toys/${id}/toy.js`)).default,tex=[];
+  for(let s=0;s<toy.sheets;s++){const a=new Art('tex');toy.art(a,s);const t=new T.CanvasTexture(await raster(a.svg(),2100));t.encoding=T.sRGBEncoding;t.anisotropy=16;tex.push(t)}
+  return toys[id]={toy,tex,steps:toy.steps()}};
+const webp=(c,q,type='image/webp')=>c.toDataURL(type,q).split(',')[1];
+window.raster=async(svg,w)=>webp(await raster(svg,w),.86);
+// 재단 매트: 10mm 모눈과 50mm마다 굵은 선
+const mat=(g,w,h)=>{g.fillStyle='#1f6b5c';g.fillRect(0,0,w,h);for(let i=0;i*30<Math.max(w,h);i++){g.fillStyle=i%5?'rgba(255,255,255,.1)':'rgba(255,255,255,.26)';g.fillRect(i*30,0,i%5?1:2,h);g.fillRect(0,i*30,w,i%5?1:2)}};
+window.shot=async(id,k,w,h,over={})=>{const {tex,steps}=await load(id),s=steps.list[k],t=over.t??s.t??.55;stage.size(w,h,1);
+  stage.show({paper:steps.at(k,t),tex,tracks:over.bare?[]:steps.tracks(k),props:over.bare||!s.props?[]:s.props(steps.before(k),t),view:{...s.view,...over.view}});stage.draw();
+  // 한 번 그린 장면을 배경과 형식만 바꾸어 여러 파일로 내보낸다
+  const out=o=>{const c=document.createElement('canvas'),z=o.scale||.5;c.width=w*z;c.height=h*z;const g=c.getContext('2d');g.imageSmoothingQuality='high';if(o.mat)mat(g,c.width,c.height);if(o.bg){g.fillStyle=o.bg;g.fillRect(0,0,c.width,c.height)}g.drawImage(stage.r.domElement,0,0,c.width,c.height);return webp(c,o.q||.86,o.type)};
+  return over.as?over.as.map(out):out(over)};
+window.sheet=async(id,s,mode,text,w)=>{const {toy}=await load(id),a=new Art(mode,text);toy.art(a,s);return webp(await raster(a.svg(),w),.86)};
+window.ready=1;
+</script>

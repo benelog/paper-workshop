@@ -1,0 +1,53 @@
+{
+ "name": "Fortune Teller",
+ "summary": "Pick a number, lift the flap and do what it says. The uncolored template leaves the lines blank for your own ideas.",
+ "paper": "80gsm copy paper is right. It has many layers, so avoid thick paper.",
+ "play": [
+  "Say a color and a number, such as \"Blue, five!\" Open it that many times, front to back and side to side in turn.",
+  "Choose one of the numbers you see, lift its flap and do the task.",
+  "Write your family's own tasks on the blank lines of the uncolored template."
+ ],
+ "science": "Flat paper turns into a solid shape when its folds move together. Even with many folds, the faces never stretch or bend.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the square",
+   "text": "Cut out the 190mm square along the solid black line."
+  },
+  "outer": {
+   "title": "Fold in four corners",
+   "text": "Lay the printed side face down and fold all four corners to the center."
+  },
+  "turn": {
+   "title": "Turn it over",
+   "text": "Turn it over without unfolding."
+  },
+  "inner": {
+   "title": "Fold in four corners again",
+   "text": "Fold the four new corners to the center. The numbers appear."
+  },
+  "crease": {
+   "title": "Fold in half both ways",
+   "text": "Fold in half one way and unfold, then do the same the other way."
+  },
+  "pop": {
+   "title": "Push up with your fingers",
+   "text": "Put your thumbs and index fingers into the four colored pockets underneath and bring them together."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Open it front to back, then side to side."
+  }
+ },
+ "sheet": {
+  "tip": "The colored squares become the outer pockets. The text in the middle hides under the numbers.",
+  "blank": "Write your tasks on the blank lines in the middle before folding.",
+  "f1": "Sing\na song",
+  "f2": "Spin around\nthree times",
+  "f3": "No giggling\nfor 10 seconds",
+  "f4": "Say something\nnice",
+  "f5": "Make an\nanimal sound",
+  "f6": "Stand on one\nfoot for 10",
+  "f7": "Give a\nbig hug",
+  "f8": "Make a\nfunny face"
+ }
+}

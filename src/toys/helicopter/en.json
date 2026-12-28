@@ -1,0 +1,38 @@
+{
+ "name": "Spinning Helicopter",
+ "summary": "Drop it from up high and it spins down slowly. One sheet makes three.",
+ "paper": "80gsm copy paper is right. Thick paper is heavier and falls faster.",
+ "play": [
+  "Raise your arm and let go with the blades on top. Do not climb on chairs or railings.",
+  "Swap the directions of the two blades and it spins the other way.",
+  "Put a paper clip on one and drop two at the same time."
+ ],
+ "science": "As it falls, air pushes up on both blades. The tilted blades are pushed in opposite directions, so the body turns.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the helicopters",
+   "text": "Cut out the three rectangles along the solid black lines. Start with your favorite."
+  },
+  "slits": {
+   "title": "Make three cuts",
+   "text": "Cut the center line at the top down to the horizontal fold line. Cut the two short lines at the waist too."
+  },
+  "sides": {
+   "title": "Fold the body",
+   "text": "Fold the left and right parts below the waist behind so they overlap."
+  },
+  "foot": {
+   "title": "Fold the bottom",
+   "text": "Fold the bottom end up behind. This part is the weight."
+  },
+  "blades": {
+   "title": "Fold the blades",
+   "text": "Fold the left blade forward and the right blade back."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Raise the blades slightly above level. Folded as shown, it spins clockwise when seen from above."
+  }
+ },
+ "sheet": {}
+}

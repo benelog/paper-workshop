@@ -1,0 +1,48 @@
+{
+ "name": "Ddakji",
+ "summary": "A traditional Korean flipping game tile woven from two sheets. The four ends lock together, so it needs no glue.",
+ "paper": "80gsm copy paper works. Use two sheets in different colors. Thicker paper makes a heavier tile.",
+ "play": [
+  "Throw your tile down at the one on the floor. Flip it over to win.",
+  "Aim beside an edge that is slightly raised.",
+  "Throw away from other people, and never swing near a face."
+ ],
+ "science": "When the tile hits the floor, the air under it is pushed sideways. That air gets under the other tile and lifts it.",
+ "steps": {
+  "margins": {
+   "title": "Fold both long edges",
+   "text": "Lay the printed side face down and fold 6mm in along both long edges. Do the same with both sheets."
+  },
+  "half": {
+   "title": "Fold in half",
+   "text": "Fold in half lengthwise to make a strip 99mm wide."
+  },
+  "ends": {
+   "title": "Fold the ends at an angle",
+   "text": "Fold the left corner of the top end and the right corner of the bottom end. Fold both strips the same way."
+  },
+  "cross": {
+   "title": "Lay them in a cross",
+   "text": "Put the red strip across the blue strip. Line up the center squares exactly."
+  },
+  "first": {
+   "title": "Fold the right end",
+   "text": "Fold the right triangle over the center."
+  },
+  "next": {
+   "title": "Fold the bottom and left ends",
+   "text": "Fold the bottom triangle, then the left one. Each goes on top of the one before."
+  },
+  "tuck": {
+   "title": "Tuck in the last end",
+   "text": "Fold the top triangle and slide its point under the right triangle you folded first."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Press it flat with your palm."
+  }
+ },
+ "sheet": {
+  "side": "Start with this side face down"
+ }
+}

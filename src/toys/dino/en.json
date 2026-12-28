@@ -1,0 +1,36 @@
+{
+ "name": "Rocking Dinosaur",
+ "summary": "A stegosaurus that stands on its round belly and rocks back and forth. Good scissors practice.",
+ "paper": "Use 120 to 160gsm paper if you can. 80gsm copy paper also stands but bends more easily.",
+ "play": [
+  "Press the tail, let go, and count the rocks.",
+  "Color the white backs of the plates.",
+  "Clip a paper clip to the head or tail and see how it tilts."
+ ],
+ "science": "The center of gravity is below the center of the round belly. That is why it returns to its resting pose after you tip it.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the dinosaur",
+   "text": "Cut along the solid black outline. Do not cut the plates on the back yet."
+  },
+  "plates": {
+   "title": "Cut the plates",
+   "text": "Pinch the back to start a cut, then cut only the black lines of the five plates. Do not cut the base, where the blue fold line is missing."
+  },
+  "fold": {
+   "title": "Fold in half",
+   "text": "Fold along the back with the print outside. Leave the plates unfolded so they stand up."
+  },
+  "pinch": {
+   "title": "Press the fold",
+   "text": "Run a fingernail along the back to sharpen the fold."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Open the sides about 40 degrees and stand it on its belly. Tap the tail to rock it."
+  }
+ },
+ "sheet": {
+  "plate": "Cut only the black lines of the plates. The gaps in the fold line are the bases of the plates."
+ }
+}

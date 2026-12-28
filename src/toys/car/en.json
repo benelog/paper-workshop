@@ -1,0 +1,52 @@
+{
+ "name": "Rolling Car",
+ "summary": "A car with wheels that really turn. Even the axles are rolled paper.",
+ "paper": "Use 120 to 160gsm paper if you can. With 80gsm copy paper, glue an extra piece of card inside each wheel.",
+ "play": [
+  "Prop up a book to make a ramp and let it roll.",
+  "Change the height of the ramp and compare the distances.",
+  "Turn the uncolored template into an ambulance or a taxi."
+ ],
+ "science": "The axle is thinner than its hole, so it turns freely. The wheels roll instead of sliding, and the car goes farther.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the parts",
+   "text": "Cut out the car body, four wheel blocks and two axle blocks."
+  },
+  "hole": {
+   "title": "Make the axle holes",
+   "text": "Push a pencil through the four cross marks on the sides and widen the holes to the circles. An adult should do this step."
+  },
+  "fold": {
+   "title": "Fold along the lines",
+   "text": "Fold every line with the print outside. Fold the two red lines the other way."
+  },
+  "box": {
+   "title": "Glue the body",
+   "text": "Stand the sides up, wrap the strip over from the front and glue it to the side tabs in order."
+  },
+  "axle": {
+   "title": "Roll the axles",
+   "text": "Roll each axle tightly to 6mm across and glue it. Cut both ends into four strips up to the marked line."
+  },
+  "wheel": {
+   "title": "Make the wheels",
+   "text": "Fold each block in half and glue it. When dry, cut out the circle. Make four."
+  },
+  "mount": {
+   "title": "Attach the wheels",
+   "text": "Spread one end of the axle and glue on a wheel. Slide the axle through the holes, then spread the other end and glue on the second wheel. Leave a gap between the wheels and the body."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "When the glue is fully dry, give it a push."
+  }
+ },
+ "sheet": {
+  "tab": "Glue",
+  "axle": "Axle",
+  "pWheel": "Wheels: fold, glue, then cut",
+  "pAxle": "Axles: roll tightly",
+  "hole": "Make holes in the four circles with cross marks."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Paper Airplane",
+ "summary": "A glider whose nose folds up to lock the wings. The folds stay shut without glue.",
+ "paper": "Plain 80gsm copy paper works best. Thick paper springs open at the folds.",
+ "play": [
+  "Hold it level at eye height and release it with a gentle push.",
+  "If it dives, bend the back edge of the wings up about 2mm.",
+  "If it climbs and stalls, flatten the back edge a little.",
+  "Put a target on the floor and see who lands closest."
+ ],
+ "science": "The folded layers at the front move the center of gravity forward. With the weight in front, the plane turns back to face forward after a wobble.",
+ "steps": {
+  "crease": {
+   "title": "Fold in half and unfold",
+   "text": "Lay the printed side face down. Fold in half lengthwise to make a center line, then unfold."
+  },
+  "corners": {
+   "title": "Fold the top corners",
+   "text": "Fold both top corners to the center line."
+  },
+  "tip": {
+   "title": "Fold the point down",
+   "text": "Fold the point down along the bottom of the triangle."
+  },
+  "second": {
+   "title": "Fold the corners again",
+   "text": "Fold the two new corners so they meet on the center line. Leave the nose flat and 24mm wide."
+  },
+  "lock": {
+   "title": "Lock with the small triangle",
+   "text": "Fold the small triangle up over the two corners to hold them."
+  },
+  "half": {
+   "title": "Turn over and fold in half",
+   "text": "Turn the paper over so the print faces up, then fold in half along the center line. The small triangle must be on the outside."
+  },
+  "wings": {
+   "title": "Fold the wings down",
+   "text": "Leave a 20mm body and fold both wings down and outward."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Set the wings level or tilted slightly up when seen from the front."
+  }
+ },
+ "sheet": {
+  "side": "Start with this side face down",
+  "sideNote": "The numbers show the folding order"
+ }
+}

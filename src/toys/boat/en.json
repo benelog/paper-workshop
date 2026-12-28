@@ -1,0 +1,52 @@
+{
+ "name": "Paper Boat",
+ "summary": "A boat folded from one uncut A4 sheet. Halfway through, it is also a hat.",
+ "paper": "80gsm copy paper is right. To float it longer, rub crayon over the outside before folding.",
+ "play": [
+  "Float it in a basin or bath and blow it along. An adult must stay nearby whenever there is water.",
+  "Load coins one at a time and count how many it carries.",
+  "Stop at step 4 and put the hat on a doll."
+ ],
+ "science": "Water pushes a boat up with a force equal to the weight of the water it moves aside. A wider bottom moves more water, so the boat can carry more.",
+ "steps": {
+  "half": {
+   "title": "Fold in half",
+   "text": "Lay the printed side face up and fold the top half down."
+  },
+  "corners": {
+   "title": "Fold the corners",
+   "text": "Fold the two corners on the folded edge to the center to make a triangle."
+  },
+  "front": {
+   "title": "Fold the front strip up",
+   "text": "Fold the front layer of the strip below the triangle up. Fold the ends that stick out to the back."
+  },
+  "back": {
+   "title": "Fold the back strip up",
+   "text": "Fold the back layer up behind, and fold its ends to the front. This is the hat."
+  },
+  "open": {
+   "title": "Open into a diamond",
+   "text": "Put your hands inside and pull the front and back apart. When the two ends meet, press it flat into a diamond."
+  },
+  "up": {
+   "title": "Fold the bottom corners up",
+   "text": "Fold the front bottom corner up to the top in front, and the back one up behind."
+  },
+  "open2": {
+   "title": "Open into a diamond again",
+   "text": "Pull the front and back apart once more to make a smaller diamond."
+  },
+  "pull": {
+   "title": "Pull the sides out",
+   "text": "Hold the two loose points at the top and pull them slowly apart. The triangle in the middle rises as the sail."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Open the bottom with your fingers so it stands."
+  }
+ },
+ "sheet": {
+  "side": "Start with this side face up"
+ }
+}

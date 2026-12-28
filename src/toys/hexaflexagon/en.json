@@ -1,0 +1,52 @@
+{
+ "name": "Hexaflexagon",
+ "summary": "Each flex shows a lion, a cat or a frog. It seems to have only two sides, but a third picture hides inside.",
+ "paper": "80gsm copy paper is right. It is glued double, so thick paper does not flex well.",
+ "play": [
+  "Repeat steps 7 and 8 to find all three pictures.",
+  "Color the three pictures yourself on the uncolored template.",
+  "Write down which picture follows which."
+ ],
+ "science": "The mathematician Arthur Stone found it in 1939 while folding strips of paper. Folding ten equilateral triangles three times hides one face inside.",
+ "steps": {
+  "cut": {
+   "title": "Cut out the strip",
+   "text": "Cut along the solid black outline."
+  },
+  "glue": {
+   "title": "Fold lengthwise and glue",
+   "text": "Fold along the long center line with the print outside, and glue the whole inside with a thin layer. Press it under a book until dry."
+  },
+  "crease": {
+   "title": "Crease every triangle",
+   "text": "Fold every line between the triangles back and forth once. Soft creases make it flex well."
+  },
+  "first": {
+   "title": "Fold back at line 1",
+   "text": "Fold the long part behind at the red line 1."
+  },
+  "second": {
+   "title": "Fold back at line 2",
+   "text": "Fold the rest behind at line 2. Lay the end on top of the first triangle to complete the lion."
+  },
+  "close": {
+   "title": "Glue the last triangle",
+   "text": "Fold the last triangle behind at line 3 and glue the two faces marked for glue together."
+  },
+  "pinch": {
+   "title": "Pinch three corners",
+   "text": "Let the center rise and bring every other corner down together, three in all."
+  },
+  "open": {
+   "title": "Open the center",
+   "text": "Pull the gap at the top center outward. The hidden cat appears. If it does not open, pinch the other three corners."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "One flex turns the lion into the cat."
+  }
+ },
+ "sheet": {
+  "note": "Fold back at the red lines 1, 2 and 3 in order"
+ }
+}

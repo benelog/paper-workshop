@@ -1,0 +1,63 @@
+{
+ "name": "Puff Rocket",
+ "summary": "Slide it onto a paper launcher and blow to send it flying. It is all paper, with no straw.",
+ "paper": "80gsm copy paper is right. Thick paper is hard to roll into a narrow tube.",
+ "play": [
+  "Never aim at the face of a person or animal. Check that nobody is in front before you blow.",
+  "Tilt the launcher up about 45 degrees and measure the distance.",
+  "Build one with a missing fin and compare how it flies.",
+  "Each person should use their own launcher."
+ ],
+ "science": "The air you blow pushes on the closed nose and drives the rocket forward. The fins at the back keep it from tumbling.",
+ "steps": {
+  "tube": {
+   "title": "Roll the launcher",
+   "text": "Leave page 2 uncut and lay the printed side face down. Roll it up from the end opposite the stripes."
+  },
+  "tubeglue": {
+   "title": "Glue the launcher",
+   "text": "The width is right when the paper edge touches the blue line. Glue the edge down from the inside."
+  },
+  "cut": {
+   "title": "Cut out the rocket parts",
+   "text": "From page 1, cut out the body, the nose and the three fins. Cut between the small tabs of the nose too."
+  },
+  "body": {
+   "title": "Roll the body",
+   "text": "Wrap the body around the launcher and glue it with the tab inside. Keep glue off the launcher and check that the body slides off easily."
+  },
+  "cone": {
+   "title": "Make the nose",
+   "text": "Roll the nose into a cone and glue the tab inside."
+  },
+  "nose": {
+   "title": "Attach the nose",
+   "text": "Fold the small tabs in, add glue and push them into the body. Press the joint so no air leaks."
+  },
+  "fins": {
+   "title": "Fold the fins",
+   "text": "Fold each fin on its center line and glue it. Spread the two tabs outward."
+  },
+  "attach": {
+   "title": "Attach the fins",
+   "text": "Glue the three fins at equal spacing near the bottom of the body."
+  },
+  "load": {
+   "title": "Load the rocket",
+   "text": "When the glue is dry, slide the rocket onto the launcher."
+  },
+  "done": {
+   "title": "Launch",
+   "text": "Check that nobody is in front, then give a short, hard puff."
+  }
+ },
+ "sheet": {
+  "tab": "Glue",
+  "pBody": "Body",
+  "pCone": "Nose",
+  "pFin": "Fins (3)",
+  "tube1": "Do not cut. Lay this side face down and roll from the top end.",
+  "tube2": "↓ Roll toward the stripes",
+  "tubeLine": "The paper edge should touch this line when rolled"
+ }
+}

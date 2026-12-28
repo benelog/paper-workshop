@@ -1,0 +1,44 @@
+{
+ "name": "Talking Frog",
+ "summary": "A hand puppet with a mouth that opens and closes. It takes only five folds.",
+ "paper": "80gsm copy paper is right. The puppet is three layers thick, so thin paper is strong enough.",
+ "play": [
+  "Put four fingers in the top pocket and your thumb in the bottom pocket to move the mouth.",
+  "Give it a name and a voice and put on a show.",
+  "Crumple small paper snacks and pick them up with the mouth."
+ ],
+ "science": "A fold works like a door hinge. One center fold joins the two jaws, so a small finger movement opens the mouth wide.",
+ "steps": {
+  "left": {
+   "title": "Fold the left side back",
+   "text": "Lay the printed side face up and fold the left third behind."
+  },
+  "right": {
+   "title": "Fold the right side back",
+   "text": "Fold the right third behind so it overlaps. You now have a long strip 70mm wide."
+  },
+  "half": {
+   "title": "Fold in half",
+   "text": "Fold the top half down so the red mouth is inside."
+  },
+  "upper": {
+   "title": "Fold the top end back",
+   "text": "Fold the end that lies on top back to the crease. The eyes now face up."
+  },
+  "lower": {
+   "title": "Fold the bottom end back",
+   "text": "Fold the other end back underneath. From the side it looks like a W."
+  },
+  "fingers": {
+   "title": "Put your fingers in",
+   "text": "Put four fingers in the gap behind the eyes and your thumb in the gap behind the jaw."
+  },
+  "done": {
+   "title": "Finished",
+   "text": "Spread your fingers to open the mouth."
+  }
+ },
+ "sheet": {
+  "side": "Start with this side face up"
+ }
+}
